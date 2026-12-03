@@ -87,8 +87,8 @@ user_stocks = {
         ],
         [
             "https://groww.in/stocks/tech-mahindra-ltd",
-            13,
-            1638.45
+            26,
+            819.22
         ],
         [
             "https://groww.in/stocks/union-bank-of-india",
@@ -249,8 +249,8 @@ user_stocks = {
         ],
         [
             "https://groww.in/stocks/tech-mahindra-ltd",
-            22,
-            1475.05
+            44,
+            737.53
         ],
         [
             "https://groww.in/stocks/union-bank-of-india",
