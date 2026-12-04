@@ -104,8 +104,8 @@ user_stocks = {
     "sp": [
         [
             "https://groww.in/stocks/abbott-india-ltd",
-            0,
-            0
+            2,
+            27750
         ],
         [
             "https://groww.in/stocks/bharat-petroleum-corporation-ltd",
