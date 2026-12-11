@@ -223,11 +223,6 @@ user_stocks = {
             7453
         ],
         [
-            "https://groww.in/stocks/punjab-national-bank",
-            3,
-            113.41
-        ],
-        [
             "https://groww.in/stocks/petronet-lng-ltd",
             7,
             280.38
@@ -259,8 +254,8 @@ user_stocks = {
         ],
         [
             "https://groww.in/stocks/wipro-ltd",
-            0,
-            0
+            2,
+            200.49
         ]
     ]
 }
